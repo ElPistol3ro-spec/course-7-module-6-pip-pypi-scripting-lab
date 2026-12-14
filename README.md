@@ -146,3 +146,35 @@ After completing this lab, you will:
 ✅ Structure projects for portability and collaboration
 
 These scripting and packaging skills are essential for building automation tools and working in modern Python development workflows.
+
+
+# Python Automation & Log Generator
+
+A modular Python CLI automation script that fetches post data from a REST API using `requests` and writes timestamped log entries to a local `.txt` file.
+
+## Setup Instructions
+
+1. Create and activate a virtual environment:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Usage
+
+Run the automation script:
+```bash
+python3 lib/generate_log.py
+```
+
+Run the test suite:
+```bash
+pytest
+```
+
+
+
